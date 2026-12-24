@@ -1,5 +1,5 @@
 #the mod name as displayed in-game
-displayName: "Java Mod Template"
+displayName: "Mobile QOL Controls"
 
 #the internal name of your mod
 name: "mobile-qol-ctrls"
@@ -11,7 +11,7 @@ author: "Snooz7725"
 main: "mobileqolcontrols.MobileQOLCtrls"
 
 #the mod description as seen in the mod dialog
-description: "A Mindustry Java mod template."
+description: "A Mindustry mod"
 
 #the mod version
 version: 1.0.0
