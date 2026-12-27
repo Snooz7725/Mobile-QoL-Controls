@@ -17,7 +17,7 @@ public class Main extends Mod{
             Time.runTask(10f, () -> {
                 BaseDialog dialog = new BaseDialog("man");
                 dialog.cont.add("Welcome").row();
-                //mod sprites are prefixed with the mod name (this mod is called 'example-java-mod' in its config)
+                //mod sprites are prefixed with the mod name
                 dialog.cont.image(Core.atlas.find("mobile-qol-ctrls-man")).pad(20f).row();
                 dialog.cont.button("Ok", dialog::hide).size(100f, 50f);
                 dialog.show();
