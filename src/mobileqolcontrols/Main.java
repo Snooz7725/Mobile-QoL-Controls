@@ -5,6 +5,7 @@ import arc.util.*;
 import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
+import mindustry.Vars;
 
 public class Main extends Mod{
 
@@ -22,6 +23,8 @@ public class Main extends Mod{
                 dialog.cont.button("Ok", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
+
+            Vars.control.input = new MobileQOLInput();
         });
     }
 
