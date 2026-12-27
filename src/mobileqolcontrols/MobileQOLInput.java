@@ -1,6 +1,6 @@
 package mobileqolcontrols;
 
-import mindustry.input
+import mindustry.input;
 
 public class MobileQOLInput extends MobileInput{
 
