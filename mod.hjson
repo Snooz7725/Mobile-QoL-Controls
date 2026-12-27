@@ -8,7 +8,7 @@ name: "mobile-qol-ctrls"
 author: "Snooz7725"
 
 #the fully qualified main class of the mod
-main: "mobileqolcontrols.MobileQOLCtrls"
+main: "mobileqolcontrols.Main"
 
 #the mod description as seen in the mod dialog
 description: "A Mindustry mod"
