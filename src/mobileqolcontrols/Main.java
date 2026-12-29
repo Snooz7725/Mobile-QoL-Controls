@@ -10,7 +10,7 @@ import mindustry.Vars;
 public class Main extends Mod{
 
     public Main(){
-        Log.info("Loaded ExampleJavaMod constructor.");
+        Log.info("Loaded mobileqolcontrols.Main constructor.");
 
         //listen for game load event
         Events.on(ClientLoadEvent.class, e -> {
@@ -23,9 +23,10 @@ public class Main extends Mod{
                 dialog.cont.button("Ok", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
-
-            Vars.control.input = new MobileQOLInput();
         });
+
+        MobileInput input = new MobileQOLInput();
+        input.add()
     }
 
     @Override
