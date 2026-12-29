@@ -6,6 +6,7 @@ import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
 import mindustry.Vars;
+import mindustry.input.MobileInput;
 
 public class Main extends Mod{
 
