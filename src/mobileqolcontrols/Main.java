@@ -14,7 +14,7 @@ public class Main extends Mod{
     public static boolean inputIsSet = false;
 
     public Main(){
-        Log.info("Loaded mobileqolcontrols.Main constructor.");
+        Log.info("[MobileQOLControls] Loaded mobileqolcontrols.Main constructor.");
 
         //listen for game load event
         Events.on(ClientLoadEvent.class, e -> {
@@ -35,7 +35,7 @@ public class Main extends Mod{
             if (Vars.clientLoaded && !inputIsSet) {
                 Vars.control.setInput(input);
                 inputIsSet = true;
-                Log.info("Input-handler set.");
+                Log.info("[MobileQOLControls] Input-handler set.");
             }
         });
 
