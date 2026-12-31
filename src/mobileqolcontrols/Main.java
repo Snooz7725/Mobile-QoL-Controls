@@ -10,7 +10,7 @@ import mindustry.input.MobileInput;
 import mindustry.Vars;
 
 public class Main extends Mod{
-    public static InputHandler input;
+    public static MobileQOLInput input;
     public static boolean inputIsSet = false;
 
     public Main(){
