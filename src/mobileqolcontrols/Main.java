@@ -27,7 +27,7 @@ public class Main extends Mod{
         });
 
         MobileInput input = new MobileQOLInput();
-        input.add();
+        Vars.control.setInput(input);
     }
 
     @Override
