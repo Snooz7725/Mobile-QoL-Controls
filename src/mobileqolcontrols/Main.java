@@ -11,6 +11,7 @@ import mindustry.Vars;
 
 public class Main extends Mod{
     public static InputHandler input;
+    public static boolean inputIsSet = false;
 
     public Main(){
         Log.info("Loaded mobileqolcontrols.Main constructor.");
@@ -31,11 +32,12 @@ public class Main extends Mod{
         });
 
         Events.run(Trigger.update, () -> {
-            if (Vars.clientLoaded) {
+            if (Vars.clientLoaded && !inputIsSet) {
                 Vars.control.setInput(input);
+                inputIsSet = true;
                 Log.info("Input-handler set.");
             }
-        })
+        });
 
     }
 
