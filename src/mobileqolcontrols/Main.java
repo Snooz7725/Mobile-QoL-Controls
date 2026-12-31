@@ -5,10 +5,12 @@ import arc.util.*;
 import mindustry.game.EventType.*;
 import mindustry.mod.*;
 import mindustry.ui.dialogs.*;
-import mindustry.Vars;
+import mindustry.game.EventType.*;
 import mindustry.input.MobileInput;
+import mindustry.Vars;
 
 public class Main extends Mod{
+    public static InputHandler input;
 
     public Main(){
         Log.info("Loaded mobileqolcontrols.Main constructor.");
@@ -24,10 +26,17 @@ public class Main extends Mod{
                 dialog.cont.button("Ok", dialog::hide).size(100f, 50f);
                 dialog.show();
             });
+
+            input = new MobileQOLInput();
         });
 
-        MobileInput input = new MobileQOLInput();
-        Vars.control.setInput(input);
+        Events.run(Trigger.update, () -> {
+            if (Vars.clientLoaded) {
+                Vars.control.setInput(input);
+                Log.info("Input-handler set.");
+            }
+        })
+
     }
 
     @Override
